@@ -1,0 +1,137 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.parent{
+    display: grid;
+    grid-template-columns: repeat(6,1fr);
+    grid-auto-rows: minmax(172px , auto);
+    grid-gap: 10px;
+    padding: 10px 10px;
+      height: 100vh; 
+
+}
+
+
+
+.dv1{
+    grid-column: 1 / 4;
+    background-image: url(../image/1bd0a591-1060-4dc4-94c4-a81db333a8ea.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.dv2{
+    background-image: url(../image/60f23ecb-caa5-4fde-97f3-9a9212e62b27.jpeg);
+      background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+     grid-column: 4 / 5;
+    grid-row: 1 / 3;
+}
+
+.dv3{
+     background-image: url(../image/3563d2f3-5ac4-4d96-9fa7-a2af5bb3ab0c.jpeg);
+      background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.dv4{
+      background-image: url(../image/Speaking\ of\ savoring\ a\ well-cooked\ meal\,\ there\ are….jpeg);
+      background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.dv5{
+    background-image: url(../image/142146e3-3878-44a5-a398-3361af3b0a1c.jpeg);
+      background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.dv6{
+    background-image: url(../image/082ba360-627b-4bbb-99c7-3b3c20f1a11f.jpeg);
+      background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.dv7{
+    background-image: url(../image/290b4ed4-bef5-4749-a18c-71921eeecedf.jpeg);
+      background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.dv8{
+    background-image: url(../image/2e8f208f-943e-4e5e-a24e-455fe5f384b8.jpeg);
+      background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.dv9{
+    background-image: url(../image/grilled\ meat\ on\ the\ grill\,\ juicy\ seasoned\ chicken\ drumsticks\ on\ a\ grill_\ ai\ generated\ Stock\ Illustration.jpeg);
+      background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.dv10{
+    background-image: url(../image/c0fcdcf5-11f0-44d1-842b-8b3ba823aa24.jpeg);
+      background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    grid-column: 1 / 3;
+    grid-row: 3 / 5;
+}
+
+.dv11{
+    background-image: url(../image/98136774-44fe-44b4-8f6c-be4b3bca62b5.jpeg);
+      background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.dv12{
+    background-image: url(../image/Ikarifq\ Author\ Portfolio\ _\ Freepik.jpeg);
+      background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    grid-column: 4 / 7;
+}
+
+.dv13{
+      background-image: url(../image/6197aad1-f410-4501-b851-293e8efaf2fd.jpeg);
+      background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.dv14{
+     background-image: url(../image/04eaa22e-f441-4ebb-a96d-b53bb385eb03.jpeg);
+      background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    grid-column: 4 / 6;
+}
+
+.dv15{
+     background-image: url(../image/b955ee57-35fe-4273-9aed-f7c99eb7a329.jpeg);
+      background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+
+
+
+
+
+
+
